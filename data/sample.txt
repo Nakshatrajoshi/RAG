@@ -1,0 +1,46 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+AI enables computers to perform tasks such as learning, reasoning, problem-solving,
+decision-making, and understanding natural language.
+
+Machine Learning (ML) is a subset of AI that allows computers to learn from data
+without being explicitly programmed. ML algorithms identify patterns in data and
+make predictions based on those patterns.
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks
+with multiple layers. Deep learning is widely used for image recognition, speech
+recognition, and natural language processing.
+
+Natural Language Processing (NLP) is a branch of AI that focuses on enabling
+computers to understand, interpret, and generate human language.
+
+Large Language Models (LLMs) are AI models trained on massive amounts of text data.
+Examples include Llama, GPT, Gemini, Claude, and Mistral. These models can answer
+questions, summarize text, write code, and generate content.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines document retrieval
+with a Large Language Model. Instead of relying only on the model's training data,
+RAG retrieves relevant documents from a knowledge base and provides them as context
+to the LLM before generating an answer.
+
+The main components of a RAG system are:
+1. Document Loader
+2. Text Splitter
+3. Embedding Model
+4. Vector Database
+5. Retriever
+6. Large Language Model
+7. Prompt Template
+
+FAISS is a vector database developed by Meta that enables efficient similarity
+search over embeddings. It is commonly used in RAG applications.
+
+Sentence Transformers convert text into dense vector embeddings. These embeddings
+allow semantic search, meaning similar texts are located close together in vector
+space.
+
+LangChain is a framework for building applications powered by Large Language Models.
+It provides tools for prompts, chains, retrieval, memory, and integrations with
+many AI services.
+
+Groq provides high-speed inference for open-source LLMs such as Llama 3.1 and
+Mixtral, making RAG applications faster and more responsive.
